@@ -84,6 +84,6 @@ also lists every change made so that the code links.
 This is an unofficial, non-commercial preservation project, not affiliated with or endorsed by the owners of
 Creatures 2. Creatures, Creatures 2 and their characters, artwork and design belong to their respective rights holders.
 
-The [MIT licence](LICENSE) covers only this project's own work: the reconstruction, comments, documentation and build
+The [BSD 3-Clause licence](LICENSE) covers only this project's own work: the reconstruction, comments, documentation and build
 tools. It grants no rights in Creatures 2 itself. The title image is the game's own artwork. If you hold rights in
 Creatures 2 and object to this project, please open an issue and it will be taken down.
